@@ -190,6 +190,12 @@ Welcome to our comprehensive collection on LLM-based agents, with an emphasis on
 |    AutoGen    | [microsoft/autogen](https://github.com/microsoft/autogen) ![GitHub stars](https://img.shields.io/github/stars/microsoft/autogen) |           A programming framework for agentic AI.            |
 | 🤖 AgentVerse🪐 | [OpenBMB/AgentVerse](https://github.com/OpenBMB/AgentVerse) ![GitHub stars](https://img.shields.io/github/stars/OpenBMB/AgentVerse) | 🤖 AgentVerse 🪐 is designed to facilitate the deployment of multiple LLM-based agents in various applications, which primarily provides two frameworks: task-solving and simulation |
 
+### Identity & Trust Layer
+
+|     Title     |                             Link                             |                         Description                          |
+| :-----------: | :----------------------------------------------------------: | :----------------------------------------------------------: |
+| TWZRD Agent Intel | [https://intel.twzrd.xyz](https://intel.twzrd.xyz) | MCP server for on-chain trust scoring of AI agent wallets on Solana. Verify counterparty identity and reputation before agent-to-agent payments. Free tools: `score_agent`, `preflight_check`. |
+
 ### Vector Database
 
 | Title  |                             Link                             |                         Description                          |
