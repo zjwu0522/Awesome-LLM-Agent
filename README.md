@@ -159,6 +159,8 @@ Welcome to our comprehensive collection on LLM-based agents, with an emphasis on
 
 - 🚀 *(UIST'2023)* Generative Agents: Interactive Simulacra of Human Behavior [[Paper](https://arxiv.org/abs/2304.03442)] [[GitHub](https://github.com/joonspk-research/generative_agents)]
 
+- 🚀 *(arXiv'2026)* CityReal: Human-Aligned Urban Behavior and City Dynamics Simulation with Large-Scale LLM Agents [[Paper](https://arxiv.org/abs/2608.16897)]
+
 - 🚀 *(NeurIPS'2023)* HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face. [[Paper](https://arxiv.org/abs/2303.17580)] [[GitHub](https://github.com/microsoft/JARVIS)]
 
 - 🔥 *(ICLR'2024)* ToRA: A Tool-Integrated Reasoning Agent for Mathematical Problem Solving [[Paper](https://arxiv.org/abs/2309.17452)] [[GitHub](https://github.com/microsoft/ToRA)]
